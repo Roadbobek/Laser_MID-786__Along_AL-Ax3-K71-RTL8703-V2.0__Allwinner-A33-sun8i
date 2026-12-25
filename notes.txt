@@ -884,3 +884,7 @@ Signed-off-by: Bobek Brzeczyszczykiewicz <admin@roadbobek.com>
 
 also changed usleep_range to fsleep in drivers/usb/musb/sunxi.c by request of Greg Kroah-Hartman, head linux usb maintainer, commit and pr smol.
 
+current patches:
+original usb/musb/phy fixes: http://lore.kernel.org/all/20261226-usb-sunxi-reset-fix-v5-0-e1f66b70555d@roadbobek.com/
+new usb/vbus fix: https://lore.kernel.org/all/20261226-usb-sunxi-vbus-fix-pr-v1-1-7367da0c100b@roadbobek.com/
+
